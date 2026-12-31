@@ -1,0 +1,55 @@
+{
+  "seed": 42,
+  "q_hat": 16.52191659551314,
+  "phys_threshold": 0.17158722387738307,
+  "results": [
+    {
+      "split": "ID (Clean)",
+      "RMSE": 0.0851,
+      "MAE": 0.0555,
+      "Coverage_%": 88.5,
+      "Avg_Width": 0.5533,
+      "Mean_Phys_Score": 0.1202,
+      "Spearman_Phys_vs_Err": 0.467,
+      "Gated_Abstain_%": 8.8,
+      "Gated_Coverage_%": 89.3,
+      "Gated_RMSE": 0.0802
+    },
+    {
+      "split": "OOD: Noise",
+      "RMSE": 0.6838,
+      "MAE": 0.5052,
+      "Coverage_%": 100.0,
+      "Avg_Width": 33.288,
+      "Mean_Phys_Score": 0.6895,
+      "Spearman_Phys_vs_Err": 0.749,
+      "Gated_Abstain_%": 75.8,
+      "Gated_Coverage_%": 100.0,
+      "Gated_RMSE": 0.4174
+    },
+    {
+      "split": "OOD: High Alpha",
+      "RMSE": 0.2464,
+      "MAE": 0.1873,
+      "Coverage_%": 69.2,
+      "Avg_Width": 1.3381,
+      "Mean_Phys_Score": 0.1097,
+      "Spearman_Phys_vs_Err": 0.802,
+      "Gated_Abstain_%": 6.2,
+      "Gated_Coverage_%": 70.1,
+      "Gated_RMSE": 0.2368
+    },
+    {
+      "split": "OOD: Both",
+      "RMSE": 0.5865,
+      "MAE": 0.4362,
+      "Coverage_%": 100.0,
+      "Avg_Width": 29.5305,
+      "Mean_Phys_Score": 0.5264,
+      "Spearman_Phys_vs_Err": 0.856,
+      "Gated_Abstain_%": 69.0,
+      "Gated_Coverage_%": 100.0,
+      "Gated_RMSE": 0.3597
+    }
+  ]
+}
